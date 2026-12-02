@@ -1,6 +1,6 @@
-# fieldskills — Eight Claude Code skills from real shipping
+# fieldskills — Eight Claude Code skills, a dollar a skill
 
-**Paid tool: $1 once (plus sales tax where it applies), then a private GitHub repository you're invited to, with every update. Buy: https://dominares.org/tools/fieldskills**
+**Paid tool: $8 once (plus sales tax where it applies), then a private GitHub repository you're invited to, with every update. Buy: https://dominares.org/tools/fieldskills**
 
 Commercial license v1.3 — see https://dominares.org/license · Support: support@dominares.org
 
@@ -8,7 +8,7 @@ fieldskills is eight skill folders for Claude Code and any agent that reads the 
 
 ## Get it
 
-Buy fieldskills at https://dominares.org/tools/fieldskills: one payment of $1, plus sales tax where it applies, and every future update. After checkout you are invited to a private GitHub repository with the source and every version published to it. The repository includes eight skill folders (a SKILL.md each), their scripts, the review recorder project, the fieldskills install command and the test suite.
+Buy fieldskills at https://dominares.org/tools/fieldskills: one payment of $8, plus sales tax where it applies, and every future update. After checkout you are invited to a private GitHub repository with the source and every version published to it. The repository includes eight skill folders (a SKILL.md each), their scripts, the review recorder project, the fieldskills install command and the test suite.
 
 Requirements: Python 3.10 or newer for the installer, standard library only. Four skills are for iOS apps and need a Mac with Xcode; one needs a site behind Cloudflare; the rest run on macOS and Linux with git, curl and rsync.
 
